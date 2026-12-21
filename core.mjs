@@ -1,4 +1,4 @@
-export const MODULES=['公基常识','数量关系','资料分析','言语理解','判断推理','言语与判断','整卷模考'];
+export const MODULES=['公基常识','数量关系','资料分析','言语理解','判断推理','言语与判断','综合练习','整卷模考'];
 export const INTERVALS=[1,3,7,14,30];
 export function dayKey(value=new Date()) {const d=new Date(value);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
 export function validDay(s){if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;const d=new Date(`${s}T12:00:00`);return !isNaN(d)&&dayKey(d)===s;}
