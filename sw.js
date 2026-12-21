@@ -1,4 +1,4 @@
-const CACHE='xiangan-shell-v1.0.0';
+const CACHE='xiangan-shell-v1.0.1';
 const SHELL=['./','./index.html','./styles.css','./app.js','./core.mjs','./plan.json','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./icons/maskable-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('xiangan-shell-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));
