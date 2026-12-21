@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="向岸">
+  <meta name="description" content="为在职备考留出清楚的每一天。课程、作业、计时、错题与复盘，放在一起。">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>向岸 · 广东备考工作台</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="desktop-aside" aria-label="关于向岸"><a class="wordmark" href="./"><span class="brand-symbol">岸</span>向岸<span class="brand-en">XIANG AN</span></a><div class="aside-copy"><div class="eyebrow">A LITTLE CLOSER, EVERY DAY</div><h1>下班之后，<br>也有自己的<br><em>前进节奏。</em></h1><p>广东事业单位 · 基本能力<br>公基与数量补弱 / 资料提速 / 限时复盘</p><div class="shore"><i></i><i></i><i></i><b>每一小步，都算数。</b></div></div><p class="aside-foot">独立使用 · 支持离线 · 记录留在你的设备</p></aside>
+    <div class="phone-shell">
+      <header class="topbar"><a class="wordmark" href="./"><span class="brand-symbol">岸</span>向岸<span class="tiny">备考工作台</span></a><button type="button" class="icon-btn" data-action="settings" aria-label="设置与备份" id="settings-button"></button></header>
+      <main id="app" tabindex="-1"><div class="loading"><span class="brand-symbol">岸</span><p>正在展开学习计划…</p></div></main>
+      <button class="running-bar" id="running-bar" hidden data-action="timer"><span class="live-dot"></span><span id="running-title">正在专注</span><b data-timer>00:00</b><span>查看 ›</span></button>
+      <nav id="bottom-nav" class="bottom-nav" aria-label="主导航"></nav>
+    </div>
+  </div>
+  <dialog id="modal"><div id="modal-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

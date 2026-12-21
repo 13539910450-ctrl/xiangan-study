@@ -1,0 +1,5 @@
+dist/
+node_modules/
+test-results/
+*.log
+*-私人*.json
